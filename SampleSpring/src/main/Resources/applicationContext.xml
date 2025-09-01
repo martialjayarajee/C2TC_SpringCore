@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	   xmlns:xsl="http://www.w3.org/2001/XMLSchema-instance"
+	   xsl:schemaLocation="http://www.springframework.org/schema/beans
+	   http://www.springframework.org/schema/beans/spring-beans.xsd">
+	   
+	   
+	   
+	   <bean id ="clothes" class="com.tnsif.SamleSpring.Clothes"/>
+	   
+	   <bean id ="food" class="com.tnsif.SampleSpring.Food"/>
+	   
+	   <bean id="customer" class="com.tnsif.SampleSpring.Customer"/>
+	   		<property name="id" value="101"/>
+	   		<property name="city" value="chennai"/>
+	   		<property name="sl" value="food"/>
+	   		
+</bean>
+
+	   
+	   
+	   
+	   
+</beans>
